@@ -59,7 +59,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 4.1k+ |
+| Stars | ★ 4.6k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ (community, most popular) |
 
@@ -83,7 +83,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 18k+ |
+| Stars | ★ 20k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ |
 
@@ -95,7 +95,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 312 |
+| Stars | ★ 352 |
 | License | MIT |
 | Rating | ⭐⭐⭐ |
 
@@ -119,7 +119,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 430 |
+| Stars | ★ 584 |
 | License | MIT |
 | Rating | ⭐⭐⭐ |
 
@@ -135,7 +135,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 162k+ |
+| Stars | ★ 202k+ |
 | License | No license file (none provided upstream; confirm terms before use) |
 | Rating | ⭐⭐⭐⭐⭐ (**official**, must-install) |
 
@@ -171,7 +171,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 6.5k+ |
+| Stars | ★ 10k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ (agent-native slide framework) |
 
@@ -183,7 +183,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 880 |
+| Stars | ★ 1.1k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ (high-throughput PDF) |
 
@@ -223,7 +223,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 2.9k+ |
+| Stars | ★ 3.6k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐⭐ (one server, all of Google) |
 
@@ -251,7 +251,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 908 |
+| Stars | ★ 1.2k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ (full M365) |
 
@@ -263,7 +263,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 407 |
+| Stars | ★ 461 |
 | License | NOASSERTION |
 | Rating | ⭐⭐⭐ (Outlook only) |
 
@@ -275,7 +275,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 278 |
+| Stars | ★ 317 |
 | License | MIT |
 | Rating | ⭐⭐⭐ |
 
@@ -291,7 +291,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 31k+ |
+| Stars | ★ 34k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐⭐ (**official**) |
 
@@ -303,7 +303,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 5.6k+ |
+| Stars | ★ 6.2k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐⭐ (most popular community Atlassian) |
 
@@ -315,7 +315,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 927 |
+| Stars | ★ 1.2k+ |
 | License | Apache-2.0 |
 | Rating | ⭐⭐⭐⭐ (**official**) |
 
@@ -351,7 +351,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 443 |
+| Stars | ★ 629 |
 | License | MIT |
 | Rating | ⭐⭐⭐ |
 
@@ -363,7 +363,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 101k+ |
+| Stars | ★ 155k+ |
 | License | Apache-2.0 |
 | Rating | ⭐⭐⭐⭐⭐ |
 
@@ -387,7 +387,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 38k+ |
+| Stars | ★ 49k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐⭐ (code intelligence) |
 
@@ -415,7 +415,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 3.2k+ |
+| Stars | ★ 4k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐⭐ (community multi-DB) |
 
@@ -451,7 +451,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 2k+ |
+| Stars | ★ 2.2k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ (read-only MySQL) |
 
@@ -475,7 +475,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 555 |
+| Stars | ★ 644 |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ (**Redis official**) |
 
@@ -503,7 +503,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 35k+ |
+| Stars | ★ 40k+ |
 | License | Apache-2.0 |
 | Rating | ⭐⭐⭐⭐⭐ (**Microsoft official**) |
 
@@ -515,7 +515,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 47k+ |
+| Stars | ★ 59k+ |
 | License | Apache-2.0 |
 | Rating | ⭐⭐⭐⭐⭐ (**Chrome official**) |
 
@@ -527,7 +527,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 7k+ |
+| Stars | ★ 8k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐⭐ (**Firecrawl official**) |
 
@@ -567,7 +567,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 5k+ |
+| Stars | ★ 5.7k+ |
 | License | NOASSERTION |
 | Rating | ⭐⭐⭐⭐⭐ (**Excalidraw official**) |
 
@@ -579,7 +579,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 2.2k+ |
+| Stars | ★ 2.7k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ (alternative Excalidraw) |
 
@@ -591,7 +591,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 57k+ |
+| Stars | ★ 119k+ |
 | License | Apache-2.0 |
 | Rating | ⭐⭐⭐⭐⭐ |
 
@@ -607,7 +607,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 3.3k+ |
+| Stars | ★ 3.7k+ |
 | License | Apache-2.0 |
 | Rating | ⭐⭐⭐⭐⭐ (**Grafana official**) |
 
@@ -619,7 +619,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 782 |
+| Stars | ★ 977 |
 | License | NOASSERTION |
 | Rating | ⭐⭐⭐⭐ (**Sentry official**) |
 
@@ -671,7 +671,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 557 |
+| Stars | ★ 614 |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ (full YouTube API) |
 
@@ -687,7 +687,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 243 |
+| Stars | ★ 279 |
 | License | MIT |
 | Rating | ⭐⭐⭐ |
 
@@ -699,7 +699,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 5.6k+ |
+| Stars | ★ 6.2k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ |
 
@@ -783,7 +783,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 8.3k+ |
+| Stars | ★ 12k+ |
 | License | Apache-2.0 |
 | Rating | ⭐⭐⭐⭐ |
 
@@ -825,7 +825,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 4k+ |
+| Stars | ★ 4.5k+ |
 | License | Apache-2.0 |
 | Rating | ⭐⭐⭐⭐⭐ (**Cloudflare official**) |
 
@@ -837,7 +837,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 1.7k+ |
+| Stars | ★ 2.1k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ (**Stripe official**) |
 
@@ -874,7 +874,7 @@
 
 | Field | Value |
 |---|---|
-| Stars | ★ 49 |
+| Stars | ★ 380 |
 | License | MIT |
 | Rating | ⭐⭐⭐ |
 
@@ -896,7 +896,7 @@ npx -y jacobian mcp
 
 | Field | Value |
 |---|---|
-| Stars | ★ 201 |
+| Stars | ★ 708 |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐⭐ (full research workflow) |
 
@@ -908,7 +908,7 @@ npx -y jacobian mcp
 
 | Field | Value |
 |---|---|
-| Stars | ★ 17 |
+| Stars | ★ 509 |
 | License | MIT |
 | Rating | ⭐⭐⭐ (narrow but deep) |
 
@@ -920,7 +920,7 @@ npx -y jacobian mcp
 
 | Field | Value |
 |---|---|
-| Stars | ★ 45 |
+| Stars | ★ 84 |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ |
 
@@ -932,7 +932,7 @@ npx -y jacobian mcp
 
 | Field | Value |
 |---|---|
-| Stars | ★ 46 |
+| Stars | ★ 73 |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ |
 
@@ -987,7 +987,7 @@ Claude is bad at token-heavy mechanical work (cost, context blowout); Codex is b
 
 | Field | Value |
 |---|---|
-| Stars | ★ 22 |
+| Stars | ★ 36 |
 | License | MIT |
 | Rating | ⭐⭐ (experimental — treat as reference) |
 
@@ -1005,7 +1005,7 @@ Claude is bad at token-heavy mechanical work (cost, context blowout); Codex is b
 
 | Field | Value |
 |---|---|
-| Stars | ★ 97k+ |
+| Stars | ★ 124k+ |
 | License | Apache-2.0 |
 | Rating | ⭐⭐⭐ |
 
@@ -1033,7 +1033,7 @@ Claude is bad at token-heavy mechanical work (cost, context blowout); Codex is b
 
 | Field | Value |
 |---|---|
-| Stars | ★ 4.8k+ |
+| Stars | ★ 5.3k+ |
 | License | MIT |
 | Rating | ⭐⭐⭐⭐ (**Exa official**) |
 
@@ -1061,7 +1061,7 @@ Claude is bad at token-heavy mechanical work (cost, context blowout); Codex is b
 
 | Field | Value |
 |---|---|
-| Stars | ★ 6.6k+ |
+| Stars | ★ 8.5k+ |
 | License | CC-BY-SA-4.0 |
 | Rating | ⭐⭐⭐⭐⭐ (**official Trail of Bits**) |
 
@@ -1073,7 +1073,7 @@ Claude is bad at token-heavy mechanical work (cost, context blowout); Codex is b
 
 | Field | Value |
 |---|---|
-| Stars | ★ 2k+ |
+| Stars | ★ 2.4k+ |
 | License | Apache-2.0 |
 | Rating | ⭐⭐⭐⭐ |
 
