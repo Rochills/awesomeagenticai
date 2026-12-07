@@ -53,7 +53,7 @@ Claude Code infrastructure for PhD researchers — skills, agents, hooks, rules 
 
 | Field | Value |
 |---|---|
-| Stars | ★ 28k+ |
+| Stars | ★ 31k+ |
 | License | Apache-2.0 |
 
 **What it teaches**: Autonomous deep-research agent — planner + multi-source crawl + report synthesis. Give it a research topic, get a markdown / PDF brief out.
@@ -160,7 +160,7 @@ Some research tasks only need Claude (dialogue, design, review). Others waste Cl
 
 | Field | Value |
 |---|---|
-| Stars | ★ 6.9k+ |
+| Stars | ★ 7.6k+ |
 | License | The AI Scientist Source Code License (source-available, non-commercial + manuscript-disclosure clause) |
 
 **What it teaches**: End-to-end multi-agent science loop: ideate → code → experiment → write → peer-review. Sakana AI's research implementation of "AI writes a full ML paper."
