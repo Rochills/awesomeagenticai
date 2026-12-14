@@ -53,7 +53,7 @@
 
 | 欄位 | 內容 |
 |---|---|
-| Stars | ★ 28k+ |
+| Stars | ★ 31k+ |
 | License | Apache-2.0 |
 
 **教什麼**：自主 deep-research agent——planner + multi-source crawl + report 合成。給定一個研究主題，自動產出 markdown / PDF brief。
@@ -160,7 +160,7 @@
 
 | 欄位 | 內容 |
 |---|---|
-| Stars | ★ 6.9k+ |
+| Stars | ★ 7.6k+ |
 | License | The AI Scientist Source Code License（source-available，非商用 + 有 manuscript-disclosure 條款） |
 
 **教什麼**：端到端的 multi-agent 科學研究 loop：構想 → 寫程式 → 跑實驗 → 寫 paper → 互審。Sakana AI 的「AI 寫整篇 ML paper」研究實作。
