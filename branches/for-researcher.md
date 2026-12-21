@@ -40,7 +40,7 @@
 
 | 欄位 | 內容 |
 |---|---|
-| Stars | ★ 8.9k+ |
+| Stars | ★ 9.8k+ |
 | License | Apache-2.0 |
 
 **教什麼**：對 PDF 文件以 **citation-grounded Q&A** 為設計目標——每個答案附句子層級的引用、減少幻覺風險。實際準確率依文件類型而異、評測結果以官方 benchmark / paper 為準。
@@ -53,7 +53,7 @@
 
 | 欄位 | 內容 |
 |---|---|
-| Stars | ★ 28k+ |
+| Stars | ★ 31k+ |
 | License | Apache-2.0 |
 
 **教什麼**：自主 deep-research agent——planner + multi-source crawl + report 合成。給定一個研究主題，自動產出 markdown / PDF brief。
@@ -160,7 +160,7 @@
 
 | 欄位 | 內容 |
 |---|---|
-| Stars | ★ 6.9k+ |
+| Stars | ★ 7.7k+ |
 | License | The AI Scientist Source Code License（source-available，非商用 + 有 manuscript-disclosure 條款） |
 
 **教什麼**：端到端的 multi-agent 科學研究 loop：構想 → 寫程式 → 跑實驗 → 寫 paper → 互審。Sakana AI 的「AI 寫整篇 ML paper」研究實作。
